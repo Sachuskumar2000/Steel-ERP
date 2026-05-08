@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo>
+
+    <!-- Main Menu -->
+
+    <menuitem id="menu_steel_root"
+              name="Steel Management"
+              sequence="10"/>
+
+    <!-- Steel Make Menu -->
+
+    <menuitem id="menu_steel_make"
+              name="Steel Makes"
+              parent="menu_steel_root"
+              action="action_steel_make"
+              sequence="1"/>
+
+</odoo>

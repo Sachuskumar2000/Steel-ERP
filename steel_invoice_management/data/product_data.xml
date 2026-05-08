@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo>
+
+    
+    
+    
+    <record id="product_plate"
+            model="product.template">
+
+        <field name="name">PLATES</field>
+
+        <field name="type">product</field>
+
+        <field name="steel_make_id"
+               ref="steel_make_sail"/>
+               
+
+        
+
+    </record>
+
+
+    <record id="product_ismb"
+            model="product.template">
+
+        <field name="name">ISMB</field>
+
+        <field name="type">product</field>
+
+        <field name="steel_make_id"
+               ref="steel_make_rolling"/>
+        <field name="grade">IS 2062 E 250 BR</field>
+
+        
+
+    </record>
+
+    <record id="product_isa"
+            model="product.template">
+
+        <field name="name">ISA</field>
+
+        <field name="type">product</field>
+
+        <field name="steel_make_id"
+               ref="steel_make_rolling"/>
+        <field name="grade">IS 2062 E 250 BR</field>       
+
+        
+
+    </record>
+
+    <record id="product_ismc"
+            model="product.template">
+
+        <field name="name">ISMC</field>
+
+        <field name="type">product</field>
+
+        <field name="steel_make_id"
+               ref="steel_make_rolling"/>
+        <field name="grade">IS 2062 E 250 BR</field>
+       
+    </record>
+
+</odoo>

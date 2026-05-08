@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<odoo>
+    <record id="steel_make_sail"
+            model="steel.make">
+
+        <field name="name">SAIL</field>
+
+    </record>
+
+    <record id="steel_make_rolling"
+            model="steel.make">
+
+        <field name="name">ROLLING</field>
+
+    </record>
+
+</odoo>
